@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { TopBar } from './Topbar/page';
+import { TopBar } from './Topbar';
 import { useUIStore } from '@/store/ui.store';
 import { messages } from '@/lib/i18n';
 import LanguageSwitcher from './LanguageSwitcher';
