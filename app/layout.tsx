@@ -2,8 +2,8 @@
 // import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
-import { Footer } from './Components/Layout/Footer/page';
-import { Header } from './Components/Layout/Header/page';
+import { Footer } from './Components/Layout/Footer';
+import { Header } from './Components/Layout/Header';
 import { useUIStore } from '@/store/ui.store';
 
 const geistSans = Geist({
